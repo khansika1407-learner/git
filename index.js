@@ -8,3 +8,7 @@ function getName(name) {
 function getRoll(){
     return 'roll Number';
 }
+
+function getsale() {
+    return 'roll';
+}
