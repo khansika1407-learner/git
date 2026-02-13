@@ -12,3 +12,7 @@ function getRoll(){
 function getsale() {
     return 'roll';
 }
+
+function feature() {
+    return 'feature';
+}
